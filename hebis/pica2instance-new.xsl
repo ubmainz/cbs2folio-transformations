@@ -1365,8 +1365,8 @@
     <!-- Dates TBD Ramsons/Sunflower -->
     <dates>
       <xsl:if test="datafield[@tag='011@']">
-        <xsl:variable name="start" select="substring(translate(datafield[@tag='011@']/subfield[@code='a'],'X?','u'),1,4)"/>
-        <xsl:variable name="end" select="substring(translate(datafield[@tag='011@']/subfield[@code='b'],'X?','u'),1,4)"/>
+        <xsl:variable name="start" select="substring(translate(datafield[@tag='011@']/subfield[@code='a'],'X?','uu'),1,4)"/>
+        <xsl:variable name="end" select="substring(translate(datafield[@tag='011@']/subfield[@code='b'],'X?','uu'),1,4)"/>
         <xsl:variable name="status" select="substring(datafield[@tag='002@']/subfield[@code='0'], 2, 1)"/>
         <xsl:variable name="has-end" select="boolean(datafield[@tag='011@']/subfield[@code='b'])"/>
         <xsl:variable name="dateTypeId">
